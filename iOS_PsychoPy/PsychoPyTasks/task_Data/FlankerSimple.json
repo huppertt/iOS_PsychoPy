@@ -1,0 +1,13 @@
+{
+  "record": {
+    "NIRS": true,
+    "EEG": true,
+    "Accel": true
+  },
+  "enable_realtime_processing": true,
+  "enable_neuro_feedback": true,
+  "expected_events": [
+    "Congruent",
+    "Incongruent"
+  ]
+}
