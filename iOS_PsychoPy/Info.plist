@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	Extra Info.plist entries merged into the auto-generated plist (GENERATE_INFOPLIST_FILE = YES).
+
+	UIFileSharingEnabled is set here explicitly because, on this Xcode/SDK version, the
+	INFOPLIST_KEY_UIFileSharingEnabled build setting was silently dropped from the generated
+	iOS Info.plist (confirmed by inspecting the built .app's Info.plist directly), even though
+	other INFOPLIST_KEY_* entries such as LSSupportsOpeningDocumentsInPlace were synthesized
+	correctly. Without UIFileSharingEnabled = true, the app's Documents folder never appears in
+	Finder's "Files" tab for the connected device, regardless of any other setting.
+	-->
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+</dict>
+</plist>

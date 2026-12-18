@@ -6,23 +6,43 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXFileReference section */
-		3413EAEF3059D6DE00D42468 /* iOS_PyschoPy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOS_PyschoPy.app; sourceTree = BUILT_PRODUCTS_DIR; };
-/* End PBXFileReference section */
+/* Begin PBXBuildFile section */
+		795B1B25382696E99DCB948A /* MuseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 43B66C85848DCB16E34AEA9B /* MuseKit */; };
+		7A1B2C3D4E5F60718293A4B5 /* PsychoPyTasks in Resources */ = {isa = PBXBuildFile; fileRef = 7A1B2C3D4E5F60718293A4B6 /* PsychoPyTasks */; };
+		A10000000000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* ContentView.swift */; };
+		A10000000000000000000002 /* DeviceConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* DeviceConnectView.swift */; };
+		A10000000000000000000003 /* LiveNeuroFeedbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* LiveNeuroFeedbackView.swift */; };
+		A10000000000000000000004 /* MuseSignalQualityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* MuseSignalQualityView.swift */; };
+		A10000000000000000000005 /* PsychoPyTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* PsychoPyTaskView.swift */; };
+		A10000000000000000000006 /* TaskSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* TaskSelectionView.swift */; };
+		A10000000000000000000007 /* View+PlatformHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* View+PlatformHelpers.swift */; };
+		A10000000000000000000008 /* iOS_PsychoPyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* iOS_PsychoPyApp.swift */; };
+		A10000000000000000000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* Assets.xcassets */; };
+		A10000000000000000000010 /* PsychoPyDeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* PsychoPyDeviceManager.swift */; };
+/* End PBXBuildFile section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		3413EAF13059D6DE00D42468 /* iOS_PyschoPy */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = iOS_PyschoPy;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
+/* Begin PBXFileReference section */
+		3413EAEF3059D6DE00D42468 /* iOS_PsychoPy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOS_PsychoPy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A1B2C3D4E5F60718293A4B6 /* PsychoPyTasks */ = {isa = PBXFileReference; lastKnownFileType = folder; path = PsychoPyTasks; sourceTree = "<group>"; };
+		A20000000000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* DeviceConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceConnectView.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* LiveNeuroFeedbackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveNeuroFeedbackView.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* MuseSignalQualityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseSignalQualityView.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* PsychoPyTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PsychoPyTaskView.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* TaskSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskSelectionView.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* View+PlatformHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+PlatformHelpers.swift"; sourceTree = "<group>"; };
+		A20000000000000000000008 /* iOS_PsychoPyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOS_PsychoPyApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000011 /* PsychoPyDeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PsychoPyDeviceManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3413EAEC3059D6DE00D42468 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				795B1B25382696E99DCB948A /* MuseKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +52,7 @@
 		3413EAE63059D6DE00D42468 = {
 			isa = PBXGroup;
 			children = (
-				3413EAF13059D6DE00D42468 /* iOS_PyschoPy */,
+				3413EAF13059D6DE00D42468 /* iOS_PsychoPy */,
 				3413EAF03059D6DE00D42468 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,17 +60,36 @@
 		3413EAF03059D6DE00D42468 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3413EAEF3059D6DE00D42468 /* iOS_PyschoPy.app */,
+				3413EAEF3059D6DE00D42468 /* iOS_PsychoPy.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3413EAF13059D6DE00D42468 /* iOS_PsychoPy */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* ContentView.swift */,
+				A20000000000000000000002 /* DeviceConnectView.swift */,
+				A20000000000000000000003 /* LiveNeuroFeedbackView.swift */,
+				A20000000000000000000004 /* MuseSignalQualityView.swift */,
+				A20000000000000000000005 /* PsychoPyTaskView.swift */,
+				A20000000000000000000006 /* TaskSelectionView.swift */,
+				A20000000000000000000007 /* View+PlatformHelpers.swift */,
+				A20000000000000000000008 /* iOS_PsychoPyApp.swift */,
+				A20000000000000000000009 /* Assets.xcassets */,
+				A20000000000000000000010 /* Info.plist */,
+				A20000000000000000000011 /* PsychoPyDeviceManager.swift */,
+				7A1B2C3D4E5F60718293A4B6 /* PsychoPyTasks */,
+			);
+			path = iOS_PsychoPy;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3413EAEE3059D6DE00D42468 /* iOS_PyschoPy */ = {
+		3413EAEE3059D6DE00D42468 /* iOS_PsychoPy */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3413EAFA3059D6DF00D42468 /* Build configuration list for PBXNativeTarget "iOS_PyschoPy" */;
+			buildConfigurationList = 3413EAFA3059D6DF00D42468 /* Build configuration list for PBXNativeTarget "iOS_PsychoPy" */;
 			buildPhases = (
 				3413EAEB3059D6DE00D42468 /* Sources */,
 				3413EAEC3059D6DE00D42468 /* Frameworks */,
@@ -60,14 +99,12 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				3413EAF13059D6DE00D42468 /* iOS_PyschoPy */,
-			);
-			name = iOS_PyschoPy;
+			name = iOS_PsychoPy;
 			packageProductDependencies = (
+				43B66C85848DCB16E34AEA9B /* MuseKit */,
 			);
-			productName = iOS_PyschoPy;
-			productReference = 3413EAEF3059D6DE00D42468 /* iOS_PyschoPy.app */;
+			productName = iOS_PsychoPy;
+			productReference = 3413EAEF3059D6DE00D42468 /* iOS_PsychoPy.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -78,14 +115,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2660;
-				LastUpgradeCheck = 2660;
+				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					3413EAEE3059D6DE00D42468 = {
 						CreatedOnToolsVersion = 26.6;
 					};
 				};
 			};
-			buildConfigurationList = 3413EAEA3059D6DE00D42468 /* Build configuration list for PBXProject "iOS_PyschoPy" */;
+			buildConfigurationList = 3413EAEA3059D6DE00D42468 /* Build configuration list for PBXProject "iOS_PsychoPy" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -94,12 +131,15 @@
 			);
 			mainGroup = 3413EAE63059D6DE00D42468;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EC514C037E201AC635C7CBFF /* XCLocalSwiftPackageReference "../../MuseKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3413EAF03059D6DE00D42468 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				3413EAEE3059D6DE00D42468 /* iOS_PyschoPy */,
+				3413EAEE3059D6DE00D42468 /* iOS_PsychoPy */,
 			);
 		};
 /* End PBXProject section */
@@ -109,6 +149,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7A1B2C3D4E5F60718293A4B5 /* PsychoPyTasks in Resources */,
+				A10000000000000000000009 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +161,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A10000000000000000000001 /* ContentView.swift in Sources */,
+				A10000000000000000000002 /* DeviceConnectView.swift in Sources */,
+				A10000000000000000000003 /* LiveNeuroFeedbackView.swift in Sources */,
+				A10000000000000000000004 /* MuseSignalQualityView.swift in Sources */,
+				A10000000000000000000005 /* PsychoPyTaskView.swift in Sources */,
+				A10000000000000000000006 /* TaskSelectionView.swift in Sources */,
+				A10000000000000000000007 /* View+PlatformHelpers.swift in Sources */,
+				A10000000000000000000008 /* iOS_PsychoPyApp.swift in Sources */,
+				A10000000000000000000010 /* PsychoPyDeviceManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -159,6 +210,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = R75KQ3V95G;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -182,6 +234,7 @@
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -221,6 +274,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = R75KQ3V95G;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -237,6 +291,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
@@ -248,39 +303,56 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = R75KQ3V95G;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS_PsychoPy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "SBU Psych Task Presenter";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This app connects to Muse, Mendi, and Mendi-SereniBrain devices over Bluetooth to record EEG and fNIRS data during tasks.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "SBUpsychiatry.iOS-PyschoPy";
+				PRODUCT_BUNDLE_IDENTIFIER = "SBUpsychiatry.iOS-PsychoPy";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Debug;
@@ -292,39 +364,56 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = R75KQ3V95G;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS_PsychoPy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "SBU Psych Task Presenter";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This app connects to Muse, Mendi, and Mendi-SereniBrain devices over Bluetooth to record EEG and fNIRS data during tasks.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "SBUpsychiatry.iOS-PyschoPy";
+				PRODUCT_BUNDLE_IDENTIFIER = "SBUpsychiatry.iOS-PsychoPy";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.5;
 			};
 			name = Release;
@@ -332,7 +421,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		3413EAEA3059D6DE00D42468 /* Build configuration list for PBXProject "iOS_PyschoPy" */ = {
+		3413EAEA3059D6DE00D42468 /* Build configuration list for PBXProject "iOS_PsychoPy" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3413EAF83059D6DF00D42468 /* Debug */,
@@ -341,7 +430,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3413EAFA3059D6DF00D42468 /* Build configuration list for PBXNativeTarget "iOS_PyschoPy" */ = {
+		3413EAFA3059D6DF00D42468 /* Build configuration list for PBXNativeTarget "iOS_PsychoPy" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3413EAFB3059D6DF00D42468 /* Debug */,
@@ -351,6 +440,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		EC514C037E201AC635C7CBFF /* XCLocalSwiftPackageReference "../../MuseKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../MuseKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		43B66C85848DCB16E34AEA9B /* MuseKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MuseKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3413EAE73059D6DE00D42468 /* Project object */;
 }

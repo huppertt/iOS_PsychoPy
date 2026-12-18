@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <title>PsychoPy Task</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jquery-ui-dist@1.12.1/jquery-ui.min.css">
+    <link rel="stylesheet" href="./lib/psychojs-2026.2.3.css">
+    <style>
+      html, body, #root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #000;
+      }
+
+      #task-error {
+        display: none;
+        box-sizing: border-box;
+        max-width: 44rem;
+        margin: 3rem auto;
+        padding: 1.5rem;
+        border-radius: 0.75rem;
+        background: #2c2c2e;
+        color: #fff;
+        font: 1rem -apple-system, BlinkMacSystemFont, sans-serif;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="task-error" role="alert"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-ui-dist@1.12.1/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/preloadjs@1.0.1/lib/preloadjs.min.js"></script>
+    <script src="./lib/psychojs-2026.2.3.iife.js"></script>
+    <script>
+      const errorElement = document.getElementById("task-error");
+
+      function showError(message) {
+        errorElement.textContent = `The task could not be started.\n\n${message}`;
+        errorElement.style.display = "block";
+      }
+
+      window.addEventListener("error", (event) => {
+        showError(event.message);
+      });
+
+      window.addEventListener("unhandledrejection", (event) => {
+        const reason = event.reason;
+        showError(reason instanceof Error ? reason.message : String(reason));
+      });
+    </script>
+  </body>
+</html>

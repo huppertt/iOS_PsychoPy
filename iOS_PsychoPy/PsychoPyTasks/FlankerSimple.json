@@ -7,7 +7,8 @@
   "enable_realtime_processing": true,
   "enable_neuro_feedback": true,
   "expected_events": [
-    "Congruent",
-    "Incongruent"
-  ]
+    "Congruent"
+  ],
+  "glm_Q": 0,
+  "Description": "This is a simple version of the classic flanker task in a block design"
 }
